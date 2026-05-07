@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Analiz - @farkhod_kamilov_</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        body { 
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); 
+            color: #1e293b; 
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 24px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+        .stat-card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+        .stat-card:hover { transform: translateY(-5px); }
+        .accent-pink { color: #eb1484; }
+        .bg-accent-pink { background-color: #eb1484; }
+    </style>
+</head>
+<body class="py-10 px-4">
+
+    <div class="max-w-4xl mx-auto">
+        <div class="glass-card p-8 mb-8 text-center">
+            <div class="relative inline-block mb-4">
+                <img src="https://via.placeholder.com/120" alt="Profile" class="w-28 h-28 rounded-full border-4 border-white shadow-lg mx-auto object-cover">
+                <div class="absolute -bottom-2 -right-2 bg-accent-pink text-white text-xs px-2 py-1 rounded-md font-bold">PRO</div>
+            </div>
+            <h1 class="text-2xl font-bold">@farkhod_kamilov_</h1>
+            <p class="text-slate-500 mb-6 font-medium italic text-sm">Raqobatchilar va Inflyuenserlar Tahlili</p>
+
+            <div class="grid grid-cols-3 gap-4 mb-8">
+                <div class="stat-card shadow-sm">
+                    <i class="fas fa-users text-blue-500 mb-2"></i>
+                    <p class="text-2xl font-bold">8,030</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Obunachilar</p>
+                </div>
+                <div class="stat-card shadow-sm">
+                    <i class="fas fa-heart text-red-500 mb-2"></i>
+                    <p class="text-2xl font-bold">54</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">O'rtacha Like</p>
+                </div>
+                <div class="stat-card shadow-sm">
+                    <i class="fas fa-comment text-green-500 mb-2"></i>
+                    <p class="text-2xl font-bold">7</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">O'rtacha Izoh</p>
+                </div>
+            </div>
+
+            <div class="bg-red-50 border border-red-100 rounded-2xl p-6">
+                <p class="text-sm text-slate-500 mb-1">Engagement Rate (Faollik Darajasi)</p>
+                <h2 class="text-4xl font-extrabold text-red-500">0.76%</h2>
+                <p class="text-xs text-red-400 mt-2">
+                    <i class="fas fa-arrow-down mr-1"></i> 3.24% — o'xshash profillarning o'rtacha ko'rsatkichidan past
+                </p>
+            </div>
+        </div>
+
+        <div class="glass-card p-8 space-y-8">
+            <h2 class="text-xl font-bold border-b pb-4 flex items-center">
+                <i class="fas fa-robot mr-2 accent-pink"></i> AI (Sun'iy Intellekt) Tahlili
+            </h2>
+
+            <section>
+                <h3 class="flex items-center text-sm font-bold text-slate-400 uppercase mb-3">
+                    <i class="fas fa-bullseye mr-2"></i> Maqsadli Auditoriya
+                </h3>
+                <div class="bg-white/50 p-4 rounded-xl text-sm leading-relaxed">
+                    Profil malakasini oshirish va biznes samaradorligini yaxshilashga intilayotgan <strong>tadbirkorlar, biznes egalari, marketing mutaxassislari va savdo jamoalarini</strong> maqsad qilgan. Kontent marketing strategiyalari va savdoni optimallashtirish atrofida aylanadi hamda uchta asosiy ustunga asoslangan: <strong>ta'limiy kontent, vebinarlar/vorkshoplar, muvaffaqiyat hikoyalari va keys-stadilar (case studies).</strong>
+                </div>
+            </section>
+
+            <section>
+                <h3 class="flex items-center text-sm font-bold text-slate-400 uppercase mb-3">
+                    <i class="fas fa-comment-dots mr-2"></i> Muloqot Ohangi (Tone of Voice)
+                </h3>
+                <div class="bg-white/50 p-4 rounded-xl text-sm leading-relaxed">
+                    Muloqot ohangi <strong>ta'limiy va ishontiruvchi</strong> bo'lib, asosiy e'tibor amaliy natijalarga qaratilgan; to'g'ridan-to'g'ri va ma'lumot beruvchi, biznes samaradorligini oshirishga kuchli e'tibor beradi. Asosiy xususiyatlar: <strong>natijaga yo'naltirilganlik, professional lekin tushunarli, amaliy strategiyalarga qaratilgan.</strong>
+                </div>
+            </section>
+
+            <section>
+                <h3 class="flex items-center text-sm font-bold text-slate-400 uppercase mb-3">
+                    <i class="fas fa-star mr-2"></i> Farqli Jihatlari
+                </h3>
+                <div class="bg-white/50 p-4 rounded-xl text-sm leading-relaxed">
+                    Profilni ajratib turuvchi elementlar: <strong>tadbirlar va amaliy kurslarga e'tibor, fikrlarni qo'llab-quvvatlash uchun statistika va ma'lumotlardan foydalanish, takrorlanuvchi va aniq harakatga chaqiriqlar (CTA).</strong>
+                </div>
+            </section>
+
+            <section>
+                <h3 class="flex items-center text-sm font-bold text-slate-400 uppercase mb-3">
+                    <i class="fas fa-hashtag mr-2"></i> Eng Ko'p Ishlatilgan Teglar
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-lg text-xs font-bold">#vebinar (1)</span>
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-lg text-xs font-bold">#tadbirkor (1)</span>
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-lg text-xs font-bold">#marketingkurs (1)</span>
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-lg text-xs font-bold">#sotuv (1)</span>
+                </div>
+            </section>
+        </div>
+
+        <p class="text-center text-slate-400 text-[10px] mt-8 uppercase tracking-widest">
+            Tahlil Sun'iy Intellekt yordamida generatsiya qilingan
+        </p>
+    </div>
+
+</body>
+</html>
